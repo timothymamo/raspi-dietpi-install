@@ -52,7 +52,7 @@ services:
     restart: unless-stopped
 
   fail2ban:
-    image: lscr.io/linuxserver/fail2ban:1.1.0-r2-ls51
+    image: lscr.io/linuxserver/fail2ban:1.1.0-r2-ls52
     container_name: fail2ban
     cap_add:
       - NET_ADMIN
