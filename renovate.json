@@ -1,7 +1,7 @@
 {
   "schedule": ["after 10am and before 5pm on sunday"],
   "prHourlyLimit": 0,
-  "extends": ["config:base"],
+  "extends": ["config:recommended"],
   "packageRules": [
     {
       "matchPackageNames": ["lscr.io/linuxserver/fail2ban"],
